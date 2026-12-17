@@ -192,6 +192,10 @@ The script dynamically constructs URLs based on the environment and parameters:
 The following npm scripts are available for convenience:
 
 ```bash
+# Alphabetically sorts the case events in the appeal JSON files by Name and then ID
+yarn orderEvents
+
+
 # Generate for dev environment
 yarn generate-dev
 
@@ -228,4 +232,5 @@ yarn generate-all
 ### Configuration
 
 The configuration for different environments is stored in `package.json` under the `config` section. For dynamic environments like `preview` and `mirrord`, only the AAC URL is stored in the configuration, while the service URL is constructed dynamically by the script.
+
 

@@ -93,9 +93,10 @@
   {"LiveFrom": "01/01/2018", "ID": "hearingVenue", "ListElementCode": "nthTyneMags", "ListElement": "NTH Tyne Mags", "DisplayOrder": 19},
   {"LiveFrom": "01/01/2018", "ID": "hearingVenue", "ListElementCode": "leedsMags", "ListElement": "Leeds Mags", "DisplayOrder": 20},
   {"LiveFrom": "01/01/2018", "ID": "hearingVenue", "ListElementCode": "alloaSherrif", "ListElement": "Alloa Sherrif Court", "DisplayOrder": 21},
-  {"LiveFrom": "01/01/2018", "ID": "hearingVenue", "ListElementCode": "iacNationalVirtual", "ListElement": "IAC National (Virtual)", "DisplayOrder": 22},
-  {"LiveFrom": "01/01/2018", "ID": "hearingVenue", "ListElementCode": "remoteHearing", "ListElement": "Remote hearing", "DisplayOrder": 23},
-  {"LiveFrom": "01/01/2018", "ID": "hearingVenue", "ListElementCode": "decisionWithoutHearing", "ListElement": "Decision Without Hearing", "DisplayOrder": 24},
+  {"LiveFrom": "01/01/2018", "ID": "hearingVenue", "ListElementCode": "kirklees", "ListElement": "Kirklees", "DisplayOrder": 22},
+  {"LiveFrom": "01/01/2018", "ID": "hearingVenue", "ListElementCode": "iacNationalVirtual", "ListElement": "IAC National (Virtual)", "DisplayOrder": 23},
+  {"LiveFrom": "01/01/2018", "ID": "hearingVenue", "ListElementCode": "remoteHearing", "ListElement": "Remote hearing", "DisplayOrder": 24},
+  {"LiveFrom": "01/01/2018", "ID": "hearingVenue", "ListElementCode": "decisionWithoutHearing", "ListElement": "Decision Without Hearing", "DisplayOrder": 25},
 
   {"LiveFrom": "01/01/2018", "ID": "hearingLength", "ListElementCode": 30, "ListElement": "30 minutes", "DisplayOrder": 1},
   {"LiveFrom": "01/01/2018", "ID": "hearingLength", "ListElementCode": 60, "ListElement": "1 hour", "DisplayOrder": 2},
@@ -1040,6 +1041,11 @@
 
   {"LiveFrom": "01/01/2018", "ID": "updateTribunalRuleList", "ListElementCode": "underRule31", "ListElement": "Correct decision error under rule 31", "DisplayOrder": 1},
   {"LiveFrom": "01/01/2018", "ID": "updateTribunalRuleList", "ListElementCode": "underRule32", "ListElement": "Review decision under rule 32 - Resident Judge only", "DisplayOrder": 2},
+
+  {"LiveFrom": "01/01/2018", "ID": "updateFtpaDecisionRuleList", "ListElementCode": "ftpaUnderRule31", "ListElement": "Correct decision error under rule 31", "DisplayOrder": 1},
+
+  {"LiveFrom": "01/01/2018", "ID": "updateFtpaDecisionCurrentDecision", "ListElementCode": "ftpaDecisionUpdated", "ListElement": "Yes, change decision", "DisplayOrder": 1},
+  {"LiveFrom": "01/01/2018", "ID": "updateFtpaDecisionCurrentDecision", "ListElementCode": "ftpaDecisionNotUpdated", "ListElement": "No", "DisplayOrder": 2},
 
   {"LiveFrom": "01/01/2018", "ID": "updateDecisionsAndReasonsDocument", "ListElementCode": "newDecisionAndReasons", "ListElement": "Yes", "DisplayOrder": 1},
   {"LiveFrom": "01/01/2018", "ID": "updateDecisionsAndReasonsDocument", "ListElementCode": "oldDecisionsAndReasons", "ListElement": "No", "DisplayOrder": 2},
